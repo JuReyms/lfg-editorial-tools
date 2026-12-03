@@ -1,0 +1,2043 @@
+.lfg-editorial-state-unprocessed {
+	--lfg-tone: #454b52;
+	--lfg-surface: #f0f0f1;
+}
+
+.lfg-editorial-state-queued {
+	--lfg-tone: #785000;
+	--lfg-surface: #fff5d9;
+}
+
+.lfg-editorial-state-incomplete {
+	--lfg-tone: #713955;
+	--lfg-surface: #f8edf4;
+}
+
+.lfg-editorial-state-review {
+	--lfg-tone: #174d78;
+	--lfg-surface: #eaf4fd;
+}
+
+.lfg-editorial-state-approved {
+	--lfg-tone: #155b39;
+	--lfg-surface: #e9f6ee;
+}
+
+.lfg-editorial-state-as_is {
+	--lfg-tone: #44407a;
+	--lfg-surface: #efeef9;
+}
+
+.lfg-editorial-badge,
+.lfg-editorial-counts a {
+	color: var(--lfg-tone);
+	background: var(--lfg-surface);
+}
+
+.lfg-editorial-badge {
+	display: inline-block;
+	padding: 2px 8px;
+	border-radius: 12px;
+	font-size: 12px;
+	font-weight: 600;
+}
+
+.lfg-editorial-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4px 8px;
+	margin-block-start: 4px;
+}
+
+.lfg-editorial-actions a {
+	text-decoration: underline;
+	text-underline-offset: 2px;
+}
+
+.wp-core-ui .button.lfg-editorial-quick-approve {
+	margin-block-start: 6px;
+	border-color: #a3c9b4;
+	background: #e9f6ee;
+	color: #155b39;
+	font-weight: 600;
+}
+
+.wp-core-ui .button.lfg-editorial-quick-approve:hover {
+	border-color: #155b39;
+	background: #d9efe2;
+	color: #124c30;
+}
+
+/* Widget du tableau de bord */
+
+.lfg-editorial-task-todo {
+	--lfg-tone: #454b52;
+	--lfg-surface: #f0f0f1;
+}
+
+.lfg-editorial-task-in-progress {
+	--lfg-tone: #174d78;
+	--lfg-surface: #eaf4fd;
+}
+
+.lfg-editorial-task-review {
+	--lfg-tone: #785000;
+	--lfg-surface: #fff5d9;
+}
+
+.lfg-editorial-task-paused {
+	--lfg-tone: #5f4b7d;
+	--lfg-surface: #f3eff8;
+}
+
+.lfg-editorial-task-done {
+	--lfg-tone: #155b39;
+	--lfg-surface: #e9f6ee;
+}
+
+.lfg-editorial-dashboard {
+	--lfg-line: #dcdcde;
+	--lfg-muted: #50575e;
+	padding: 4px 0 2px;
+}
+
+.lfg-editorial-dashboard .dashicons {
+	width: 16px;
+	height: 16px;
+	font-size: 16px;
+	line-height: 1;
+	flex: none;
+}
+
+:is(#dashboard-widgets, .lfg-editorial-home) .lfg-editorial-dashboard .lfg-editorial-section {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	margin: 0 0 12px;
+	color: #1d2327;
+	font-size: 13px;
+	font-weight: 600;
+	letter-spacing: 0.04em;
+	text-transform: uppercase;
+}
+
+:is(#dashboard-widgets, .lfg-editorial-home) .lfg-editorial-dashboard .lfg-editorial-section ~ .lfg-editorial-section {
+	margin-top: 20px;
+	padding-top: 16px;
+	border-top: 1px solid var(--lfg-line);
+}
+
+.lfg-editorial-section .dashicons {
+	color: var(--wp-admin-theme-color, #2271b1);
+}
+
+.lfg-editorial-counts {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 8px;
+	margin: 0 0 12px;
+}
+
+.lfg-editorial-counts li {
+	display: flex;
+	min-width: 0;
+	margin: 0;
+}
+
+.lfg-editorial-counts a {
+	display: flex;
+	flex: 1;
+	flex-direction: column;
+	gap: 2px;
+	padding: 10px 12px 10px 14px;
+	border: 1px solid transparent;
+	border-inline-start: 4px solid var(--lfg-tone);
+	border-radius: 4px 8px 8px 4px;
+	font-size: 12px;
+	font-weight: 500;
+	text-decoration: none;
+	overflow-wrap: anywhere;
+	transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
+}
+
+.lfg-editorial-counts a:is(:hover, :focus-visible) {
+	border-color: var(--lfg-tone);
+	box-shadow: 0 2px 6px rgb(0 0 0 / 0.08);
+	transform: translateY(-1px);
+}
+
+.lfg-editorial-counts a:hover span {
+	text-decoration: underline;
+}
+
+.lfg-editorial-counts strong {
+	font-size: 24px;
+	font-weight: 700;
+	line-height: 1.15;
+	font-variant-numeric: tabular-nums;
+}
+
+.lfg-editorial-counts a.is-empty strong {
+	opacity: 0.55;
+}
+
+.lfg-editorial-rights {
+	display: flex;
+	align-items: flex-start;
+	gap: 8px;
+	margin: 0;
+	padding: 8px 10px;
+	border-radius: 6px;
+	background: #f6f7f7;
+	color: var(--lfg-muted);
+	font-size: 12px;
+	line-height: 1.5;
+}
+
+.lfg-editorial-rights .dashicons {
+	margin-top: 2px;
+}
+
+.lfg-editorial-task-group + .lfg-editorial-task-group {
+	margin-top: 20px;
+}
+
+/* Titre d'un groupe de chantiers : un bandeau à la couleur de l'état, pour séparer À faire, En cours et À valider d'un coup d'œil. */
+:is(#dashboard-widgets, .lfg-editorial-home) .lfg-editorial-dashboard .lfg-editorial-task-heading {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	margin: 0 0 8px;
+	padding: 7px 10px;
+	border-inline-start: 4px solid var(--lfg-tone);
+	border-radius: 3px 6px 6px 3px;
+	background: var(--lfg-surface);
+	color: var(--lfg-tone);
+	font-size: 12px;
+	font-weight: 700;
+	letter-spacing: 0.04em;
+	text-transform: uppercase;
+}
+
+.lfg-editorial-task-count {
+	min-width: 20px;
+	margin-inline-start: auto;
+	padding: 0 6px;
+	border-radius: 10px;
+	background: #fff;
+	letter-spacing: 0;
+	font-size: 11px;
+	line-height: 18px;
+	text-align: center;
+	font-variant-numeric: tabular-nums;
+}
+
+.lfg-editorial-task-list {
+	margin: 0;
+}
+
+.lfg-editorial-task-list > li {
+	margin: 0 0 6px;
+	padding: 10px 12px;
+	border: 1px solid var(--lfg-line);
+	border-inline-start: 3px solid var(--lfg-tone, var(--lfg-line));
+	border-radius: 4px 6px 6px 4px;
+	background: #fff;
+	overflow-wrap: anywhere;
+}
+
+.lfg-editorial-task-list > li:last-child {
+	margin-bottom: 0;
+}
+
+.lfg-editorial-task-title {
+	display: block;
+	color: #1d2327;
+	font-size: 13px;
+	line-height: 1.4;
+}
+
+.lfg-editorial-task-list .lfg-editorial-task-note {
+	margin: 4px 0 0;
+	color: #2c3338;
+}
+
+.lfg-editorial-task-meta,
+.lfg-editorial-dashboard-links {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 6px 8px;
+}
+
+.lfg-editorial-task-meta {
+	margin-top: 8px;
+}
+
+.lfg-editorial-task-owner,
+.lfg-editorial-task-source {
+	display: inline-flex;
+	align-items: center;
+	gap: 4px;
+	max-width: 100%;
+	padding: 1px 8px 1px 6px;
+	border-radius: 10px;
+	background: #f0f0f1;
+	color: var(--lfg-muted);
+	font-size: 12px;
+	line-height: 20px;
+}
+
+.lfg-editorial-dashboard code.lfg-editorial-task-source {
+	padding-inline-start: 8px;
+	font-size: 11px;
+}
+
+a.lfg-editorial-task-source {
+	color: var(--wp-admin-theme-color, #2271b1);
+	text-decoration: none;
+}
+
+a.lfg-editorial-task-source:is(:hover, :focus-visible) {
+	background: #e6eef5;
+	text-decoration: underline;
+}
+
+.lfg-editorial-task-list .description {
+	margin: 6px 0 0;
+	font-size: 11px;
+}
+
+.lfg-editorial-dashboard .lfg-editorial-task-more {
+	margin: 6px 0 0; padding-inline-start: 12px;
+	color: var(--lfg-muted);
+	font-size: 12px;
+	font-style: italic;
+}
+
+.lfg-editorial-dashboard .lfg-editorial-empty {
+	margin: 0;
+	padding: 12px;
+	border: 1px dashed var(--lfg-line);
+	border-radius: 6px;
+	color: var(--lfg-muted);
+	text-align: center;
+}
+
+.lfg-editorial-completed,
+.lfg-editorial-dashboard-links {
+	margin-top: 16px;
+	padding-top: 12px;
+	border-top: 1px solid var(--lfg-line);
+}
+
+.lfg-editorial-completed summary {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	color: var(--lfg-tone);
+	cursor: pointer;
+	font-weight: 600;
+	list-style: none;
+}
+
+.lfg-editorial-completed summary::-webkit-details-marker {
+	display: none;
+}
+
+.lfg-editorial-completed summary::before {
+	content: "\f345";
+	font: normal 16px/1 dashicons;
+	transition: transform 0.15s ease;
+}
+
+.lfg-editorial-completed[open] summary::before {
+	transform: rotate(90deg);
+}
+
+.lfg-editorial-completed[open] summary {
+	margin-bottom: 8px;
+}
+
+.lfg-editorial-dashboard-links .button {
+	display: inline-flex;
+	align-items: center;
+	gap: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.lfg-editorial-counts a,
+	.lfg-editorial-completed summary::before {
+		transition: none;
+	}
+
+	.lfg-editorial-counts a:is(:hover, :focus-visible) {
+		transform: none;
+	}
+}
+
+/* Vue d'ensemble : les compteurs en haut, le travail à gauche, les réglages à droite. */
+.lfg-editorial-home {
+	display: grid;
+	gap: 16px;
+	max-width: 1280px;
+	margin-top: 12px;
+}
+
+.lfg-editorial-home .lfg-editorial-panel-head h2 {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	margin: 0;
+	font-size: 15px;
+}
+
+.lfg-editorial-home .lfg-editorial-panel-head h2 .dashicons {
+	color: var(--wp-admin-theme-color, #2271b1);
+}
+
+.lfg-editorial-home .lfg-editorial-panel > h2:first-child {
+	margin-top: 0;
+	font-size: 15px;
+}
+
+.lfg-editorial-home-counts .lfg-editorial-counts {
+	grid-template-columns: repeat(6, minmax(0, 1fr));
+}
+
+.lfg-editorial-home-columns {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) minmax(400px, 1fr);
+	align-items: start;
+	gap: 16px;
+}
+
+/* Sans réglages (compte sans droit sur la liste du mémo) : le travail seul. */
+.lfg-editorial-home-columns.is-single {
+	grid-template-columns: minmax(0, 1fr);
+}
+
+.lfg-editorial-home-main,
+.lfg-editorial-home-settings {
+	display: grid;
+	gap: 16px;
+	min-width: 0;
+}
+
+.lfg-editorial-home-settings .regular-text {
+	width: 100%;
+	max-width: 25em;
+}
+
+/* Fiches avec une consigne à lire. */
+.lfg-editorial-pending-list {
+	display: grid;
+	gap: 6px;
+	margin: 0;
+}
+
+.lfg-editorial-pending-list li {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 4px 10px;
+	margin: 0;
+	padding: 8px 10px;
+	border: 1px solid #dcdcde;
+	border-inline-start: 3px solid #d63638;
+	border-radius: 4px 6px 6px 4px;
+}
+
+.lfg-editorial-pending-title {
+	font-weight: 600;
+	text-decoration: none;
+}
+
+.lfg-editorial-pending-title:is(:hover, :focus-visible) {
+	text-decoration: underline;
+}
+
+.lfg-editorial-pending-date {
+	color: #50575e;
+	font-size: 12px;
+}
+
+.lfg-editorial-pending-text {
+	flex-basis: 100%;
+	color: #2c3338;
+	font-size: 12px;
+}
+
+@media (max-width: 1100px) {
+	.lfg-editorial-home-counts .lfg-editorial-counts {
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+	}
+}
+
+@media (max-width: 960px) {
+	.lfg-editorial-home-columns {
+		grid-template-columns: minmax(0, 1fr);
+	}
+}
+
+@media (max-width: 600px) {
+	.lfg-editorial-home-counts .lfg-editorial-counts {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+
+.lfg-editorial-followup {
+	max-width: 1280px;
+}
+
+.lfg-editorial-followup-header {
+	display: flex;
+	align-items: baseline;
+	flex-wrap: wrap;
+	gap: 6px 16px;
+	margin: 14px 0 12px;
+}
+
+.lfg-editorial-followup-header h2 {
+	margin: 0;
+	font-size: 18px;
+}
+
+/* En-tête avec vignette : la boîte de l'image a une taille fixe, les liens ne bougent pas au chargement. */
+.lfg-editorial-followup-header.has-cover {
+	display: grid;
+	grid-template-columns: 200px minmax(0, 1fr) auto;
+	align-items: start;
+	gap: 20px;
+	padding: 16px;
+	border: 1px solid #dcdcde;
+	border-radius: 6px;
+	background: #fff;
+}
+
+.lfg-editorial-cover {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 200px;
+	aspect-ratio: 3 / 2;
+	overflow: hidden;
+	border: 1px solid #dcdcde;
+	border-radius: 6px;
+	background: #f6f7f7;
+}
+
+.lfg-editorial-cover img {
+	display: block;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+a.lfg-editorial-cover:focus-visible {
+	outline: 2px solid var(--wp-admin-theme-color, #2271b1);
+	outline-offset: 2px;
+}
+
+.lfg-editorial-cover.is-empty {
+	flex-direction: column;
+	gap: 4px;
+	color: #50575e;
+	font-size: 12px;
+}
+
+.lfg-editorial-cover.is-empty .dashicons {
+	width: 28px;
+	height: 28px;
+	font-size: 28px;
+	color: #a7aaad;
+}
+
+.lfg-editorial-followup-heading {
+	display: grid;
+	align-content: start;
+	gap: 10px;
+	min-width: 0;
+}
+
+.lfg-editorial-followup-meta {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 4px 12px;
+	margin: 0;
+	color: #50575e;
+	font-size: 12px;
+}
+
+.lfg-editorial-followup-header .lfg-editorial-followup-title {
+	margin: 0;
+	color: #1d2327;
+	font-size: 24px;
+	font-weight: 600;
+	line-height: 1.25;
+	overflow-wrap: anywhere;
+}
+
+.lfg-editorial-followup-links,
+.lfg-editorial-followup-nav {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px;
+}
+
+.wp-core-ui .lfg-editorial-followup-links .button {
+	display: inline-flex;
+	align-items: center;
+	gap: 4px;
+}
+
+.lfg-editorial-followup-links .dashicons {
+	width: 16px;
+	height: 16px;
+	font-size: 16px;
+}
+
+.lfg-editorial-followup-nav {
+	justify-content: flex-end;
+}
+
+.lfg-editorial-followup-position {
+	color: #50575e;
+}
+
+@media (max-width: 782px) {
+	.lfg-editorial-followup-header.has-cover {
+		grid-template-columns: 120px minmax(0, 1fr);
+		gap: 12px;
+	}
+
+	.lfg-editorial-cover {
+		width: 120px;
+	}
+
+	.lfg-editorial-followup-header .lfg-editorial-followup-title {
+		font-size: 20px;
+	}
+
+	.lfg-editorial-followup-nav {
+		grid-column: 1 / -1;
+		justify-content: flex-start;
+	}
+}
+
+.lfg-editorial-followup-layout,
+.lfg-editorial-followup-aside {
+	display: grid;
+	align-items: start;
+	gap: 12px;
+}
+
+/* Fiche de suivi : le travail à gauche, le pilotage à droite, comme dans l'éditeur WordPress. */
+.lfg-editorial-followup .lfg-editorial-followup-layout {
+	grid-template-columns: minmax(0, 2fr) minmax(280px, 1fr);
+	gap: 16px;
+}
+
+.lfg-editorial-followup-main {
+	display: grid;
+	gap: 12px;
+	min-width: 0;
+}
+
+.lfg-editorial-panel h3 {
+	margin: 0 0 10px;
+	font-size: 14px;
+}
+
+.lfg-editorial-panel-head {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 6px 12px;
+	margin-bottom: 10px;
+}
+
+.lfg-editorial-panel-head h3 {
+	margin: 0;
+}
+
+.lfg-editorial-panel-head h3 label {
+	font-weight: inherit;
+}
+
+.lfg-editorial-panel-hint {
+	color: #50575e;
+	font-size: 12px;
+	font-weight: 400;
+}
+
+.lfg-editorial-panel-head h3 .lfg-editorial-panel-hint::before {
+	content: "· ";
+}
+
+.lfg-editorial-brief-new {
+	margin-top: 12px;
+	padding-top: 12px;
+	border-top: 1px solid #f0f0f1;
+}
+
+.lfg-editorial-state-panel select {
+	width: 100%;
+	max-width: 100%;
+}
+
+.lfg-editorial-state-panel .description {
+	margin: 6px 0 0;
+}
+
+.lfg-editorial-followup .notice {
+	margin: 0 0 12px;
+}
+
+.lfg-editorial-panel {
+	min-width: 0;
+	padding: 14px 16px;
+	border: 1px solid #dcdcde;
+	border-radius: 6px;
+	background: #fff;
+}
+
+.lfg-editorial-panel h3,
+.lfg-editorial-panel > :first-child {
+	margin-top: 0;
+}
+
+.lfg-editorial-panel > :last-child {
+	margin-bottom: 0;
+}
+
+.lfg-editorial-field {
+	display: grid;
+	gap: 5px;
+}
+
+.lfg-editorial-field > label {
+	font-weight: 600;
+}
+
+.lfg-editorial-field > select {
+	justify-self: start;
+}
+
+.lfg-editorial-field > textarea {
+	width: 100%;
+	min-height: 58px;
+	resize: vertical;
+}
+
+/* Consignes et Retour : deux grandes zones, une dictée par l'administrateur, une tenue par l'agent. */
+.lfg-editorial-text {
+	margin: 0 0 14px;
+}
+
+.lfg-editorial-text-label,
+.lfg-editorial-text-head > label {
+	font-weight: 600;
+}
+
+.lfg-editorial-text-head {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 6px 12px;
+}
+
+/* « Nouvelle consigne » est un sous-titre du bloc Consignes. */
+.lfg-editorial-text-head + .lfg-editorial-text-head > label {
+	font-weight: 400;
+}
+
+.wp-core-ui .button.lfg-editorial-insert-date {
+	display: inline-flex;
+	align-items: center;
+	gap: 4px;
+}
+
+.lfg-editorial-insert-date .dashicons {
+	width: 16px;
+	height: 16px;
+	font-size: 16px;
+}
+
+.lfg-editorial-text > textarea {
+	min-height: 10em;
+	line-height: 1.5;
+}
+
+/* Fil des consignes : la plus récente en haut, chacune datée. */
+.lfg-editorial-briefs {
+	display: grid;
+	gap: 8px;
+	max-height: 32em;
+	margin: 4px 0 0;
+	padding: 0;
+	overflow-y: auto;
+	list-style: none;
+}
+
+.lfg-editorial-briefs > li {
+	margin: 0;
+	padding: 8px 10px;
+	border: 1px solid #dcdcde;
+	border-inline-start: 3px solid #a7aaad;
+	border-radius: 4px;
+	background: #f6f7f7;
+}
+
+.lfg-editorial-briefs > li.is-latest {
+	border-inline-start-color: var(--wp-admin-theme-color, #2271b1);
+	background: #fff;
+}
+
+.lfg-editorial-brief-meta {
+	margin: 0 0 4px;
+	color: #50575e;
+	font-size: 12px;
+}
+
+.lfg-editorial-brief-latest {
+	margin-inline-start: 4px;
+	padding: 0 6px;
+	border-radius: 8px;
+	background: #eaf4fd;
+	color: #174d78;
+	font-weight: 600;
+}
+
+.lfg-editorial-brief-text {
+	line-height: 1.5;
+	white-space: pre-wrap;
+	overflow-wrap: anywhere;
+}
+
+.lfg-editorial-brief-remove {
+	display: inline-block;
+	margin-top: 6px;
+	color: #50575e;
+	font-size: 12px;
+}
+
+.lfg-editorial-briefs-empty {
+	margin: 4px 0 0;
+	color: #50575e;
+}
+
+/* Repère « consigne à lire » : dans la fiche, à côté du titre Consignes, et dans la colonne de la liste. */
+.lfg-editorial-brief-flag {
+	display: inline-flex;
+	align-items: center;
+	gap: 4px;
+	padding: 2px 8px;
+	border-radius: 12px;
+	background: #fcf0e3;
+	color: #8a4600;
+	font-size: 12px;
+	font-weight: 600;
+	line-height: 1.4;
+}
+
+.lfg-editorial-brief-flag .dashicons {
+	width: 14px;
+	height: 14px;
+	font-size: 14px;
+}
+
+.lfg-editorial-brief-flag.is-small {
+	margin-top: 4px;
+	padding: 1px 6px;
+	font-size: 11px;
+}
+
+/* Journal des Retours, replié sous la zone. */
+.lfg-editorial-history {
+	margin-top: 8px;
+}
+
+.lfg-editorial-history summary {
+	color: var(--wp-admin-theme-color, #2271b1);
+	cursor: pointer;
+	font-weight: 600;
+}
+
+.lfg-editorial-history[open] summary {
+	margin-bottom: 6px;
+}
+
+/* Mémo de passage : un panneau de la colonne de droite. */
+.lfg-editorial-memo {
+	margin: 0;
+}
+
+.lfg-editorial-memo legend {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	float: left;
+	width: 100%;
+	margin: 0 0 8px;
+	padding: 0;
+	font-size: 14px;
+	font-weight: 600;
+}
+
+.lfg-editorial-memo legend + * {
+	clear: both;
+}
+
+.lfg-editorial-memo-count {
+	padding: 0 8px;
+	border-radius: 10px;
+	background: #f0f0f1;
+	font-variant-numeric: tabular-nums;
+	font-weight: 600;
+}
+
+.lfg-editorial-memo-list {
+	display: grid;
+	gap: 4px;
+	margin: 4px 0 6px;
+}
+
+.lfg-editorial-memo-list li {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: baseline;
+	gap: 2px 10px;
+	margin: 0;
+}
+
+.lfg-editorial-memo-by {
+	color: #50575e;
+	font-size: 12px;
+	font-style: italic;
+}
+
+.lfg-editorial-memo .button-link {
+	margin-inline-start: 6px;
+}
+
+.lfg-editorial-memo-badge {
+	display: inline-block;
+	margin-top: 4px;
+	padding: 1px 6px;
+	border-radius: 10px;
+	background: #f0f0f1;
+	color: #50575e;
+	font-size: 11px;
+	font-weight: 600;
+}
+
+.lfg-editorial-memo-badge.is-complete {
+	background: #e9f6ee;
+	color: #155b39;
+}
+
+.lfg-editorial-memo-settings {
+	table-layout: fixed;
+}
+
+.lfg-editorial-memo-settings th:nth-child(1) {
+	width: 56px;
+}
+
+.lfg-editorial-memo-settings th:nth-child(3) {
+	width: 48px;
+}
+
+.lfg-editorial-memo-settings th:nth-child(4) {
+	width: 76px;
+}
+
+.lfg-editorial-memo-settings :is(th, td) {
+	padding-inline: 6px;
+}
+
+.lfg-editorial-memo-settings input.small-text {
+	width: 100%;
+	max-width: 56px;
+}
+
+.lfg-editorial-memo-settings input.regular-text {
+	width: 100%;
+}
+
+.lfg-editorial-memo-add {
+	display: inline-flex;
+	align-items: center;
+	gap: 4px;
+}
+
+.lfg-editorial-text .description {
+	margin: 0;
+}
+
+.lfg-editorial-trace {
+	font-style: italic;
+}
+
+.lfg-editorial-form-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+.lfg-editorial-followup-aside .widefat {
+	overflow-wrap: anywhere;
+}
+
+/* Une seule colonne : les échanges et la barre d'action d'abord, puis le mémo, les changements et la validation. */
+@media (max-width: 960px) {
+	.lfg-editorial-followup .lfg-editorial-followup-layout {
+		grid-template-columns: minmax(0, 1fr);
+		gap: 12px;
+	}
+}
+
+/* Compteur Validé : le total, avec la part des sept derniers jours. */
+.lfg-editorial-count-week {
+	font-size: 11px;
+	font-weight: 400;
+	opacity: 0.85;
+}
+
+/* Filtre par identifiants de la liste des articles. */
+.lfg-editorial-ids-filter {
+	width: 14em;
+	max-width: 100%;
+}
+
+/* Consigne générale du site, en haut de la fiche de suivi. */
+.lfg-editorial-site-brief {
+	margin: 0 0 16px;
+	border-left: 4px solid var(--wp-admin-theme-color, #2271b1);
+}
+.lfg-editorial-site-brief.lfg-editorial-panel {
+	padding-block: 10px;
+}
+.lfg-editorial-site-brief summary {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4px 8px;
+	align-items: center;
+	cursor: pointer;
+}
+.lfg-editorial-site-brief-title {
+	font-weight: 600;
+}
+.lfg-editorial-site-brief-date {
+	color: #50575e;
+	font-size: 12px;
+}
+.lfg-editorial-site-brief.is-new {
+	border-left-color: #d63638;
+}
+.lfg-editorial-site-brief-text p {
+	margin: 8px 0 0;
+}
+
+/* Boutons de l'en-tête de la vue d'ensemble. */
+.lfg-editorial-panel-actions {
+	display: inline-flex;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+.lfg-editorial-panel-actions .dashicons {
+	margin: 3px 4px 0 -2px;
+	font-size: 18px;
+	width: 18px;
+	height: 18px;
+}
+
+/* Versions précédentes de la consigne générale. */
+.lfg-editorial-site-brief-history summary {
+	cursor: pointer;
+	font-weight: 600;
+}
+.lfg-editorial-site-brief-history ol {
+	margin: 8px 0 0 1.5em;
+}
+.lfg-editorial-site-brief-history li {
+	padding: 8px 0;
+	border-bottom: 1px solid #dcdcde;
+}
+.lfg-editorial-site-brief-version {
+	color: #50575e;
+}
+
+/* Titre de chantier cliquable : ouvre la fiche du chantier. */
+.lfg-editorial-task-title a {
+	color: inherit;
+	text-decoration: none;
+}
+.lfg-editorial-task-title a:hover,
+.lfg-editorial-task-title a:focus {
+	color: var(--lfg-tone, #2271b1);
+	text-decoration: underline;
+}
+
+/* Échanges, façon messagerie : la consigne à gauche, le Retour de l'agent à droite, le fil défile dans sa zone. */
+.lfg-editorial-thread-scroll {
+	max-height: clamp(320px, 56vh, 640px);
+	overflow-y: auto;
+	padding: 14px 12px;
+	border: 1px solid #e0e0e0;
+	border-radius: 8px;
+	background: #f6f7f7;
+	overscroll-behavior: contain;
+}
+.lfg-editorial-thread-scroll:focus-visible {
+	outline: 2px solid var(--wp-admin-theme-color, #2271b1);
+	outline-offset: 2px;
+}
+.lfg-editorial-thread {
+	display: flex;
+	flex-direction: column;
+	gap: 14px;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+.lfg-editorial-day {
+	align-self: center;
+	margin: 0;
+}
+.lfg-editorial-day span {
+	display: inline-block;
+	padding: 2px 12px;
+	border: 1px solid #dcdcde;
+	border-radius: 12px;
+	background: #fff;
+	color: #50575e;
+	font-size: 11px;
+	font-weight: 600;
+}
+.lfg-editorial-day span::first-letter {
+	text-transform: uppercase;
+}
+.lfg-editorial-msg {
+	display: flex;
+	align-items: flex-end;
+	gap: 8px;
+	max-width: min(78%, 680px);
+	margin: 0;
+}
+.lfg-editorial-msg.is-brief {
+	align-self: flex-start;
+}
+.lfg-editorial-msg.is-retour {
+	flex-direction: row-reverse;
+	align-self: flex-end;
+}
+.lfg-editorial-msg-avatar {
+	display: inline-flex;
+	flex: none;
+	align-items: center;
+	justify-content: center;
+	width: 32px;
+	height: 32px;
+	border-radius: 50%;
+	background: var(--wp-admin-theme-color, #2271b1);
+	color: #fff;
+	font-size: 12px;
+	font-weight: 700;
+}
+.lfg-editorial-msg.is-retour .lfg-editorial-msg-avatar {
+	background: #00703c;
+}
+.lfg-editorial-msg-body {
+	display: grid;
+	gap: 3px;
+	min-width: 0;
+}
+.lfg-editorial-msg-meta {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 2px 6px;
+	margin: 0 4px;
+	color: #50575e;
+	font-size: 11px;
+}
+.lfg-editorial-msg.is-retour .lfg-editorial-msg-meta {
+	justify-content: flex-end;
+}
+.lfg-editorial-msg-meta strong {
+	color: #1d2327;
+	font-size: 12px;
+}
+.lfg-editorial-msg-kind {
+	color: #646970;
+}
+.lfg-editorial-msg-bubble {
+	position: relative;
+	padding: 9px 13px;
+	border: 1px solid #dcdcde;
+	border-radius: 16px;
+	background: #fff;
+}
+.lfg-editorial-msg.is-brief .lfg-editorial-msg-bubble {
+	border-bottom-left-radius: 4px;
+}
+.lfg-editorial-msg.is-retour .lfg-editorial-msg-bubble {
+	border-color: #b6dcc4;
+	border-bottom-right-radius: 4px;
+	background: #e9f6ee;
+}
+.lfg-editorial-msg.is-pending .lfg-editorial-msg-bubble {
+	border-color: #d63638;
+	box-shadow: 0 0 0 1px #d63638;
+}
+.lfg-editorial-msg.is-current .lfg-editorial-msg-bubble {
+	border-color: #00703c;
+}
+.lfg-editorial-msg-text {
+	line-height: 1.5;
+	white-space: pre-wrap;
+	overflow-wrap: anywhere;
+}
+.lfg-editorial-msg-badge {
+	padding: 0 7px;
+	border-radius: 10px;
+	background: #fff;
+	color: #1d2327;
+	font-size: 10px;
+	font-weight: 600;
+	line-height: 1.6;
+}
+.lfg-editorial-msg-badge.is-pending {
+	background: #fcf0f1;
+	color: #8a2424;
+}
+/* Retirer un message (administrateur) : une petite corbeille discrète dans la bulle. */
+.lfg-editorial-msg-remove {
+	position: absolute;
+	top: -10px;
+	right: -10px;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 22px;
+	height: 22px;
+	border: 1px solid #dcdcde;
+	border-radius: 50%;
+	background: #fff;
+	color: #8c8f94;
+	cursor: pointer;
+	opacity: 0;
+	transition: opacity 0.15s;
+}
+.lfg-editorial-msg.is-retour .lfg-editorial-msg-remove {
+	right: auto;
+	left: -10px;
+}
+.lfg-editorial-msg:hover .lfg-editorial-msg-remove,
+.lfg-editorial-msg-remove:focus-within,
+.lfg-editorial-msg-remove:has(input:checked) {
+	opacity: 1;
+}
+.lfg-editorial-msg-remove input {
+	position: absolute;
+	opacity: 0;
+	pointer-events: none;
+}
+.lfg-editorial-msg-remove .dashicons {
+	width: 14px;
+	height: 14px;
+	font-size: 14px;
+}
+.lfg-editorial-msg-remove:has(input:focus-visible) {
+	outline: 2px solid var(--wp-admin-theme-color, #2271b1);
+}
+.lfg-editorial-msg-remove:has(input:checked) {
+	border-color: #d63638;
+	background: #d63638;
+	color: #fff;
+}
+.lfg-editorial-msg-bubble:has(.lfg-editorial-msg-remove input:checked) .lfg-editorial-msg-text {
+	opacity: 0.45;
+	text-decoration: line-through;
+}
+@media (hover: none) {
+	.lfg-editorial-msg-remove {
+		opacity: 0.6;
+	}
+}
+@media (prefers-reduced-motion: reduce) {
+	.lfg-editorial-msg-remove {
+		transition: none;
+	}
+}
+
+/* Le panneau des échanges tient dans l'écran : le fil défile, la zone d'écriture reste en bas (hauteur posée par admin.js). */
+.lfg-editorial-thread-panel {
+	display: flex;
+	flex-direction: column;
+	min-height: 0;
+}
+.lfg-editorial-thread-panel.is-sized {
+	height: var(--lfg-chat-height);
+}
+.lfg-editorial-thread-panel.is-sized .lfg-editorial-thread-scroll {
+	flex: 1 1 auto;
+	min-height: 140px;
+	max-height: none;
+}
+
+/* Zone d'écriture, en bas du fil : le champ, puis la date, l'état et Envoyer sur une ligne. */
+.lfg-editorial-composer {
+	display: grid;
+	flex: none;
+	gap: 8px;
+	margin-top: 10px;
+	padding: 10px;
+	border: 1px solid #c3c4c7;
+	border-radius: 12px;
+	background: #fff;
+}
+.lfg-editorial-composer:focus-within {
+	border-color: var(--wp-admin-theme-color, #2271b1);
+	box-shadow: 0 0 0 1px var(--wp-admin-theme-color, #2271b1);
+}
+.lfg-editorial-composer textarea {
+	width: 100%;
+	min-height: 3.2em;
+	max-height: 40vh;
+	padding: 4px 6px;
+	border: 0;
+	box-shadow: none;
+	line-height: 1.5;
+	resize: vertical;
+}
+.lfg-editorial-composer textarea:focus {
+	border: 0;
+	box-shadow: none;
+	outline: none;
+}
+.lfg-editorial-composer-bar {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px 12px;
+}
+.lfg-editorial-composer-state {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+}
+.lfg-editorial-composer-state label {
+	color: #50575e;
+	font-weight: 600;
+}
+.lfg-editorial-composer-send {
+	display: inline-flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin-inline-start: auto;
+}
+.wp-core-ui .button.lfg-editorial-send {
+	display: inline-flex;
+	align-items: center;
+	gap: 4px;
+	border-radius: 18px;
+	padding-inline: 14px;
+}
+.lfg-editorial-send .dashicons {
+	width: 18px;
+	height: 18px;
+	font-size: 18px;
+}
+.lfg-editorial-composer .description {
+	margin: 0;
+	font-size: 12px;
+}
+.lfg-editorial-state-hint {
+	margin: 6px 4px 0;
+}
+
+/* Raccourcis d'état de l'en-tête : Valider d'un clic, ou renvoyer à À reprendre. */
+.lfg-editorial-quick-states {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+.wp-core-ui .lfg-editorial-quick-approved::before {
+	content: "✓ ";
+}
+
+/* Consigne générale : un bouton Afficher / Masquer bien visible sur la ligne repliée. */
+.lfg-editorial-site-brief summary {
+	list-style: none;
+}
+.lfg-editorial-site-brief summary::-webkit-details-marker {
+	display: none;
+}
+.lfg-editorial-site-brief-toggle {
+	display: inline-flex;
+	align-items: center;
+	gap: 2px;
+	margin-inline-start: auto;
+	padding: 2px 10px;
+	border: 1px solid var(--wp-admin-theme-color, #2271b1);
+	border-radius: 14px;
+	color: var(--wp-admin-theme-color, #2271b1);
+	font-size: 12px;
+	font-weight: 600;
+}
+.lfg-editorial-site-brief-toggle .dashicons {
+	width: 16px;
+	height: 16px;
+	font-size: 16px;
+}
+.lfg-editorial-site-brief:not([open]) .lfg-editorial-site-brief-toggle .is-open,
+.lfg-editorial-site-brief[open] .lfg-editorial-site-brief-toggle .is-closed {
+	display: none;
+}
+.lfg-editorial-site-brief[open] .lfg-editorial-site-brief-toggle .dashicons {
+	transform: rotate(180deg);
+}
+.lfg-editorial-site-brief summary:hover .lfg-editorial-site-brief-toggle,
+.lfg-editorial-site-brief summary:focus-visible .lfg-editorial-site-brief-toggle {
+	background: var(--wp-admin-theme-color, #2271b1);
+	color: #fff;
+}
+
+/* Changements depuis le début du travail : une liste. */
+.lfg-editorial-changes {
+	display: grid;
+	gap: 8px;
+	margin: 0;
+}
+.lfg-editorial-changes li {
+	display: grid;
+	gap: 2px;
+	margin: 0;
+	overflow-wrap: anywhere;
+}
+.lfg-editorial-change-before {
+	color: #50575e;
+}
+.lfg-editorial-memo-group {
+	display: block;
+	margin: 0 0 6px;
+}
+
+/* Téléphone : en-tête compact, barre d'action fixée en bas de l'écran, zones tactiles plus grandes. */
+@media (max-width: 782px) {
+	.lfg-editorial-followup-header.has-cover {
+		grid-template-columns: 72px minmax(0, 1fr);
+		padding: 12px;
+	}
+	.lfg-editorial-cover {
+		width: 72px;
+	}
+	.lfg-editorial-followup-header .lfg-editorial-followup-title {
+		font-size: 18px;
+	}
+	/* La vignette à côté de l'état et du titre, les boutons sur une ligne pleine largeur en dessous. */
+	.lfg-editorial-followup-header.has-cover .lfg-editorial-followup-heading {
+		display: contents;
+	}
+	.lfg-editorial-followup-header.has-cover .lfg-editorial-cover {
+		grid-row: span 2;
+	}
+	.lfg-editorial-followup-header.has-cover :is(.lfg-editorial-followup-meta, .lfg-editorial-followup-title) {
+		grid-column: 2;
+	}
+	.lfg-editorial-followup-links,
+	.lfg-editorial-followup-nav {
+		grid-column: 1 / -1;
+	}
+	.wp-core-ui .lfg-editorial-followup-header .button {
+		padding-inline: 8px;
+		font-size: 12px;
+	}
+	.lfg-editorial-msg {
+		max-width: 94%;
+	}
+	.lfg-editorial-thread-scroll {
+		max-height: 62vh;
+		padding: 10px 8px;
+	}
+	.lfg-editorial-msg-avatar {
+		width: 26px;
+		height: 26px;
+		font-size: 10px;
+	}
+	.lfg-editorial-composer-send {
+		flex: 1 1 100%;
+		justify-content: flex-end;
+	}
+	.wp-core-ui .lfg-editorial-composer .button {
+		min-height: 40px;
+	}
+	.lfg-editorial-composer-state select {
+		min-height: 40px;
+	}
+	.lfg-editorial-memo-list li {
+		padding-block: 4px;
+	}
+}
+
+/* Fiche de suivi sur ordinateur : un en-tête plus compact, pour que les échanges et la zone d'écriture tiennent dans l'écran. */
+@media (min-width: 783px) {
+	.lfg-editorial-followup .lfg-editorial-followup-header.has-cover {
+		grid-template-columns: 140px minmax(0, 1fr) auto;
+		gap: 16px;
+		margin-top: 8px;
+		padding: 12px 14px;
+	}
+	.lfg-editorial-followup .lfg-editorial-cover {
+		width: 140px;
+	}
+	.lfg-editorial-followup .lfg-editorial-followup-header .lfg-editorial-followup-title {
+		font-size: 20px;
+	}
+	.lfg-editorial-followup-header.has-cover .lfg-editorial-followup-heading {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		gap: 8px;
+	}
+	.lfg-editorial-followup-header.has-cover :is(.lfg-editorial-followup-meta, .lfg-editorial-followup-title) {
+		flex-basis: 100%;
+	}
+}
+.lfg-editorial-followup .lfg-editorial-site-brief {
+	margin-bottom: 12px;
+}
+/* Les avis des autres extensions, rangés sous la fiche. */
+.lfg-editorial-notices-end {
+	margin: 24px 0 8px;
+	border: 0;
+}
+
+/* ============ Fiche de suivi, façon messagerie (0.17.0) ============ */
+
+/* En-tête sur une ligne : retour, vignette, titre, pastille d'état, aperçu, panneau. */
+.lfg-editorial-bar {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	margin: 8px 0 10px;
+	padding: 8px 10px;
+	border: 1px solid #dcdcde;
+	border-radius: 10px;
+	background: #fff;
+}
+.lfg-editorial-followup .lfg-editorial-bar .lfg-editorial-cover {
+	flex: none;
+	width: 40px;
+	height: 40px;
+	aspect-ratio: 1;
+	border-radius: 8px;
+}
+.lfg-editorial-bar .lfg-editorial-cover.is-empty span:not(.dashicons) {
+	display: none;
+}
+.lfg-editorial-bar-title {
+	flex: 1;
+	min-width: 0;
+}
+.lfg-editorial-followup .lfg-editorial-bar .lfg-editorial-followup-title {
+	margin: 0;
+	overflow: hidden;
+	font-size: 16px;
+	line-height: 1.3;
+	white-space: nowrap;
+	text-overflow: ellipsis;
+}
+.lfg-editorial-bar-meta {
+	margin: 0;
+	overflow: hidden;
+	color: #646970;
+	font-size: 12px;
+	white-space: nowrap;
+	text-overflow: ellipsis;
+}
+.lfg-editorial-bar-icon {
+	display: inline-flex;
+	flex: none;
+	align-items: center;
+	justify-content: center;
+	width: 34px;
+	height: 34px;
+	padding: 0;
+	border: 0;
+	border-radius: 50%;
+	background: transparent;
+	color: #1d2327;
+	cursor: pointer;
+	text-decoration: none;
+}
+.lfg-editorial-bar-icon:hover,
+.lfg-editorial-bar-icon:focus-visible {
+	background: #f0f0f1;
+	color: var(--wp-admin-theme-color, #2271b1);
+}
+.lfg-editorial-bar-icon .dashicons {
+	width: 20px;
+	height: 20px;
+	font-size: 20px;
+}
+.wp-core-ui .button.lfg-editorial-bar-view {
+	display: inline-flex;
+	flex: none;
+	align-items: center;
+	gap: 4px;
+}
+.lfg-editorial-bar-view .dashicons {
+	width: 16px;
+	height: 16px;
+	font-size: 16px;
+}
+
+/* Pastille d'état : un menu qui applique l'état d'un clic. */
+.lfg-editorial-state-menu {
+	position: relative;
+	flex: none;
+}
+.lfg-editorial-state-menu summary {
+	display: inline-flex;
+	align-items: center;
+	gap: 2px;
+	cursor: pointer;
+	list-style: none;
+}
+.lfg-editorial-state-menu summary::-webkit-details-marker {
+	display: none;
+}
+.lfg-editorial-state-menu summary .dashicons {
+	width: 14px;
+	height: 14px;
+	font-size: 14px;
+}
+.lfg-editorial-state-menu summary:focus-visible {
+	outline: 2px solid var(--wp-admin-theme-color, #2271b1);
+	outline-offset: 2px;
+}
+.lfg-editorial-state-options {
+	position: absolute;
+	top: calc(100% + 6px);
+	right: 0;
+	z-index: 50;
+	display: grid;
+	min-width: 220px;
+	padding: 4px;
+	border: 1px solid #c3c4c7;
+	border-radius: 10px;
+	background: #fff;
+	box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+}
+.lfg-editorial-state-option {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	width: 100%;
+	padding: 9px 12px;
+	border: 0;
+	border-radius: 6px;
+	background: none;
+	color: #1d2327;
+	font: inherit;
+	text-align: left;
+	cursor: pointer;
+}
+button.lfg-editorial-state-option:hover,
+button.lfg-editorial-state-option:focus-visible {
+	background: #f0f6fc;
+}
+.lfg-editorial-state-option.is-approve {
+	color: #00703c;
+	font-weight: 600;
+}
+.lfg-editorial-state-option.is-approve::before {
+	content: "✓";
+}
+.lfg-editorial-state-option.is-current {
+	color: #646970;
+	cursor: default;
+}
+
+/* Repère « la consigne générale a changé », au-dessus du fil. */
+.lfg-editorial-brief-news {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	margin: 0 0 10px;
+	padding: 6px 10px;
+	border-radius: 8px;
+	background: #fcf0f1;
+	color: #8a2424;
+}
+
+/* Zone d'écriture : un champ qui grandit et un bouton d'envoi rond. */
+.lfg-editorial-composer {
+	display: flex;
+	align-items: flex-end;
+	gap: 8px;
+	padding: 6px 6px 6px 12px;
+	border-radius: 22px;
+}
+.lfg-editorial-composer textarea {
+	flex: 1;
+	min-height: 0;
+	max-height: 35vh;
+	padding: 7px 0;
+	resize: none;
+}
+.lfg-editorial-send {
+	display: inline-flex;
+	flex: none;
+	align-items: center;
+	justify-content: center;
+	width: 38px;
+	height: 38px;
+	border: 0;
+	border-radius: 50%;
+	background: var(--wp-admin-theme-color, #2271b1);
+	color: #fff;
+	cursor: pointer;
+}
+.lfg-editorial-send:hover,
+.lfg-editorial-send:focus-visible {
+	background: var(--wp-admin-theme-color-darker-10, #135e96);
+}
+.lfg-editorial-send:focus-visible {
+	outline: 2px solid var(--wp-admin-theme-color, #2271b1);
+	outline-offset: 2px;
+}
+.lfg-editorial-send .dashicons {
+	width: 20px;
+	height: 20px;
+	font-size: 20px;
+}
+
+/* Panneau des détails : colonne de droite sur grand écran, tiroir glissant ailleurs. */
+.lfg-editorial-details-head {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 8px;
+}
+.lfg-editorial-details-head h3 {
+	margin: 0;
+	font-size: 14px;
+}
+.lfg-editorial-details-fiche {
+	display: grid;
+	gap: 8px;
+}
+.lfg-editorial-details-link {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+}
+.lfg-editorial-details-nav {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin-top: 4px;
+}
+.lfg-editorial-followup .lfg-editorial-followup-layout {
+	grid-template-columns: minmax(0, 1fr) 340px;
+}
+.lfg-editorial-followup.is-details-hidden .lfg-editorial-followup-layout {
+	grid-template-columns: minmax(0, 1fr);
+}
+.lfg-editorial-followup.is-details-hidden .lfg-editorial-details {
+	display: none;
+}
+@media (min-width: 1101px) {
+	.lfg-editorial-details-close {
+		display: none;
+	}
+}
+@media (max-width: 1100px) {
+	.lfg-editorial-followup .lfg-editorial-followup-layout,
+	.lfg-editorial-followup.is-details-hidden .lfg-editorial-followup-layout {
+		grid-template-columns: minmax(0, 1fr);
+	}
+	.lfg-editorial-followup .lfg-editorial-details,
+	.lfg-editorial-followup.is-details-hidden .lfg-editorial-details {
+		position: fixed;
+		top: var(--wp-admin--admin-bar--height, 32px);
+		right: 0;
+		bottom: 0;
+		z-index: 100000;
+		display: grid;
+		align-content: start;
+		width: min(380px, 90vw);
+		padding: 12px;
+		overflow-y: auto;
+		background: #f0f0f1;
+		box-shadow: -4px 0 20px rgba(0, 0, 0, 0.15);
+		transform: translateX(105%);
+		visibility: hidden;
+		transition: transform 0.2s ease, visibility 0.2s;
+	}
+	.lfg-editorial-followup.is-details-open .lfg-editorial-details {
+		transform: none;
+		visibility: visible;
+	}
+	.lfg-editorial-details-backdrop:not([hidden]) {
+		position: fixed;
+		inset: 0;
+		z-index: 99999;
+		background: rgba(0, 0, 0, 0.35);
+	}
+}
+@media (max-width: 600px) {
+	.lfg-editorial-bar {
+		gap: 6px;
+		padding: 6px;
+	}
+	.lfg-editorial-bar-label,
+	.lfg-editorial-bar-meta {
+		display: none;
+	}
+	.wp-core-ui .button.lfg-editorial-bar-view {
+		padding: 0 6px;
+	}
+	.lfg-editorial-followup .lfg-editorial-bar .lfg-editorial-cover {
+		width: 34px;
+		height: 34px;
+	}
+	.lfg-editorial-followup .lfg-editorial-bar .lfg-editorial-followup-title {
+		font-size: 14px;
+	}
+}
+@media (prefers-reduced-motion: reduce) {
+	.lfg-editorial-followup .lfg-editorial-details {
+		transition: none;
+	}
+}
+
+/* Avis de la fiche (enregistré, mémo, verrou) : discrets, pour laisser la place au fil. */
+.lfg-editorial-followup .notice.inline {
+	margin: 0 0 8px;
+	padding: 2px 10px;
+}
+.lfg-editorial-followup .notice.inline p {
+	margin: 4px 0;
+	font-size: 12px;
+}
+
+/* Ligne au-dessus du fil : la consigne à lire à gauche, l'aperçu et l'état à droite. */
+.lfg-editorial-thread-head {
+	display: flex;
+	flex: none;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 6px 8px;
+	margin-bottom: 8px;
+}
+.lfg-editorial-thread-tools {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	margin-inline-start: auto;
+}
+.lfg-editorial-chip {
+	display: inline-flex;
+	align-items: center;
+	gap: 4px;
+	padding: 3px 10px;
+	border: 1px solid #c3c4c7;
+	border-radius: 14px;
+	background: #fff;
+	color: #1d2327;
+	font-size: 12px;
+	font-weight: 600;
+	line-height: 1.6;
+	text-decoration: none;
+}
+.lfg-editorial-chip:hover,
+.lfg-editorial-chip:focus-visible {
+	border-color: #2271b1;
+	color: #2271b1;
+}
+.lfg-editorial-chip .dashicons {
+	width: 14px;
+	height: 14px;
+	font-size: 14px;
+}
+.lfg-editorial-thread-tools .lfg-editorial-state-menu summary {
+	padding: 3px 10px;
+	border-radius: 14px;
+	font-size: 12px;
+	line-height: 1.6;
+}
+
+/* Couleurs du chat : la consigne en bleu doux, le Retour en vert doux, sans bordures lourdes. */
+.lfg-editorial-thread-scroll {
+	border-color: #ececec;
+	background: #fafafa;
+}
+.lfg-editorial-msg-avatar {
+	background: #2f5f9e;
+}
+.lfg-editorial-msg.is-retour .lfg-editorial-msg-avatar {
+	background: #1f7a4d;
+}
+.lfg-editorial-msg.is-brief .lfg-editorial-msg-bubble {
+	border-color: transparent;
+	background: #e9f1fb;
+	color: #13263f;
+}
+.lfg-editorial-msg.is-retour .lfg-editorial-msg-bubble {
+	border-color: transparent;
+	background: #e6f4ec;
+	color: #12301f;
+}
+.lfg-editorial-msg.is-pending .lfg-editorial-msg-bubble {
+	border-color: #d63638;
+	box-shadow: none;
+}
+.lfg-editorial-msg.is-current .lfg-editorial-msg-bubble {
+	border-color: #8fcbab;
+}
+.lfg-editorial-msg-badge {
+	background: #f0f0f1;
+}
+.lfg-editorial-send {
+	background: #2271b1;
+}
+.lfg-editorial-send:hover,
+.lfg-editorial-send:focus-visible {
+	background: #135e96;
+}
+.lfg-editorial-composer:focus-within {
+	border-color: #2271b1;
+	box-shadow: 0 0 0 1px #2271b1;
+}
+
+/* Fiche : rien sous le chat (le pied de page et les marges de l'administration laissaient un vide en faisant défiler). */
+.lfg-editorial-followup .lfg-editorial-thread-panel {
+	margin-bottom: 0;
+}
+body:has(.lfg-editorial-followup) #wpbody-content {
+	padding-bottom: 16px;
+}
+body:has(.lfg-editorial-followup) #wpfooter {
+	display: none;
+}
+
+/* Menu d'état : seul l'état en place porte la coche, en tête et sur fond teinté ; Valider reste vert, sans coche. */
+.lfg-editorial-state-option.is-approve::before {
+	content: none;
+}
+.lfg-editorial-state-option.is-current {
+	order: -1;
+	margin-bottom: 4px;
+	background: #f0f6fc;
+	color: #1d2327;
+	font-weight: 600;
+}
+.lfg-editorial-state-option.is-current .dashicons {
+	color: #2271b1;
+}
+.lfg-editorial-state-now {
+	margin-inline-start: auto;
+	padding-inline-start: 12px;
+	color: #646970;
+	font-size: 11px;
+	font-weight: 400;
+}
+.lfg-editorial-flag-short {
+	display: none;
+}
+
+/* Le champ d'écriture s'agrandit dès qu'on le touche, pour voir ce qu'on écrit. */
+.lfg-editorial-composer.is-writing textarea {
+	min-height: 6.5em;
+}
+
+/* Téléphone : la ligne du fil sur une seule ligne, « À lire » à gauche, l'aperçu et l'état à droite. */
+@media (max-width: 600px) {
+	.lfg-editorial-thread-head {
+		flex-wrap: nowrap;
+	}
+	.lfg-editorial-flag-long {
+		display: none;
+	}
+	.lfg-editorial-flag-short {
+		display: inline;
+	}
+	.lfg-editorial-thread-head .lfg-editorial-brief-flag {
+		flex: none;
+	}
+	.lfg-editorial-composer.is-writing textarea {
+		min-height: 9em;
+	}
+}
+.lfg-editorial-state-option {
+	box-sizing: border-box;
+}
+
+/* Consigne générale : un bouton de la ligne du fil, qui ouvre la consigne seule dans une fenêtre. */
+.lfg-editorial-thread-head {
+	position: relative;
+	justify-content: flex-end;
+}
+.lfg-editorial-brief-pop summary {
+	list-style: none;
+	cursor: pointer;
+}
+.lfg-editorial-brief-pop summary::-webkit-details-marker {
+	display: none;
+}
+.lfg-editorial-brief-pop[open] summary {
+	border-color: #2271b1;
+	color: #2271b1;
+}
+.lfg-editorial-chip-short {
+	display: none;
+}
+.lfg-editorial-dot {
+	width: 8px;
+	height: 8px;
+	border-radius: 50%;
+	background: #d63638;
+}
+.lfg-editorial-brief-pop-panel {
+	position: absolute;
+	top: calc(100% + 6px);
+	right: 0;
+	left: 0;
+	z-index: 60;
+	max-height: min(60vh, 480px);
+	overflow-y: auto;
+	padding: 12px 14px;
+	border: 1px solid #c3c4c7;
+	border-radius: 10px;
+	background: #fff;
+	box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+}
+.lfg-editorial-brief-pop-head {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 4px 8px;
+	margin-bottom: 4px;
+}
+.lfg-editorial-brief-pop-head .lfg-editorial-pop-close {
+	margin-inline-start: auto;
+}
+@media (max-width: 600px) {
+	.lfg-editorial-chip-long,
+	.lfg-editorial-thread-tools .lfg-editorial-chip .lfg-editorial-chip-label {
+		display: none;
+	}
+	.lfg-editorial-chip-short {
+		display: inline;
+	}
+}
