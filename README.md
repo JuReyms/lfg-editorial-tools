@@ -55,14 +55,11 @@ Un agent peut faire tout le suivi par l’API REST, sous `/wp-json/lfg-editorial
 ### Publier une version
 
 1. Passer la version dans l’en-tête de `lfg-editorial-tools.php` et dans `LFG_EDITORIAL_TOOLS_VERSION`.
-2. Ajouter sa section en haut de `CHANGELOG.md`.
-3. Commiter, puis construire le zip :
+2. Ajouter sa section `## X.Y.Z` en haut de `CHANGELOG.md`.
+3. Commiter et pousser `main`.
+4. Lancer `bash bin/release.sh` : zip dans `dist/`, étiquette `vX.Y.Z`, release GitHub avec le zip et la section du journal.
 
-```sh
-git archive --format=zip --prefix=lfg-editorial-tools/ --output=dist/lfg-editorial-tools-X.Y.Z.zip HEAD
-```
-
-Essayer le zip sur un site local avant de l’installer en production.
+`bash bin/release.sh --zip` construit seulement le zip, à essayer sur un site local avant toute publication. Le zip ne contient que les fichiers commités, sans les fichiers de développement (liste dans `.gitattributes`).
 
 ### Journal
 
@@ -115,8 +112,11 @@ An agent can do the whole follow-up through the REST API under `/wp-json/lfg-edi
 ### Publishing a release
 
 1. Bump the version in the `lfg-editorial-tools.php` header and in `LFG_EDITORIAL_TOOLS_VERSION`.
-2. Add its section at the top of `CHANGELOG.md`.
-3. Commit, then build the zip with the `git archive` command above.
+2. Add its `## X.Y.Z` section at the top of `CHANGELOG.md`.
+3. Commit and push `main`.
+4. Run `bash bin/release.sh`: zip in `dist/`, `vX.Y.Z` tag, GitHub release with the zip and the changelog section.
+
+`bash bin/release.sh --zip` only builds the zip, to try on a local site before publishing. The zip contains committed files only, without development files (listed in `.gitattributes`).
 
 ### Changelog
 
